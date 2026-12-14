@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-blue: #1769E8;
+  --color-brand-electric: #3478F6;
+  --color-brand-navy: #101828;
+  --color-brand-bg: #F5F7FA;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-text: #172033;
+  --color-brand-muted: #697586;
+  --color-brand-border: #E6EAF0;
+  --color-brand-accent: #DCEAFF;
+  --color-brand-icon-bg: #EAF2FF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F7FA;
+    color: #172033;
+    font-family: var(--font-inter), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #F5F7FA;
+    color: #172033;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-inter), sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: #1769E8;
+    color: #FFFFFF;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1769E8;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

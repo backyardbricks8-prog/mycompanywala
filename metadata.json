@@ -1,0 +1,6 @@
+{
+  "name": "MyCompanyWala",
+  "description": "Corporate consultancy, company registration, GST & tax compliance, trademark protection, and legal documentation services across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
